@@ -39,6 +39,4 @@ then run:
 :lua vim.pack.update(nil, { offline = true, target = "lockfile" })
 ```
 
-Review and write the confirmation buffer, then restart once more. The former
-`~/.local/share/nvim/lazy` directory is intentionally left in place during the
-migration and can be removed manually after the new configuration is accepted.
+Review and write the confirmation buffer, then restart once more.
